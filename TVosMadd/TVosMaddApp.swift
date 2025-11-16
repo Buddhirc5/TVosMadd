@@ -2,7 +2,7 @@
 //  TVosMaddApp.swift
 //  TVosMadd
 //
-//  Created by Buddhi Sandeepa on 2025-11-13.
+//  The Living Room Library - Main App Entry Point
 //
 
 import SwiftUI
